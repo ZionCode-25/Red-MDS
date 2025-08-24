@@ -1,0 +1,11 @@
+/* Archivo principal que importa todos los módulos CSS */
+@import url("./variables.css");
+@import url("./base.css");
+@import url("./header.css");
+@import url("./auth.css");
+@import url("./feed.css");
+@import url("./forms.css");
+@import url("./news.css");
+@import url("./dark-mode.css");
+@import url("./mobile.css");
+@import url("./utilities.css");

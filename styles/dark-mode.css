@@ -1,0 +1,149 @@
+/* --- Tema Oscuro --- */
+body.dark-mode {
+  --primary-blue: #0d1b2a;
+  --background-light: #1b263b;
+  --text-dark: #e0e1dd;
+  --text-light: #ffffff;
+  --border-color: #415a77;
+}
+
+body.dark-mode .post-creator-card,
+body.dark-mode .post-card,
+body.dark-mode .news-card,
+body.dark-mode .article-detail,
+body.dark-mode .user-dropdown-menu,
+body.dark-mode .contact-grid,
+body.dark-mode .search-filter-container {
+  background-color: #243049;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+body.dark-mode .post-creator-header textarea,
+body.dark-mode .comment-input {
+  color: var(--text-dark);
+}
+
+body.dark-mode .comment-bubble {
+  background-color: #1b263b;
+}
+
+body.dark-mode .user-dropdown-menu a,
+body.dark-mode .user-dropdown-menu .dark-mode-toggle {
+  color: var(--text-dark);
+}
+
+body.dark-mode .user-dropdown-menu a:hover {
+  background-color: #1b263b;
+}
+
+/* Mejorar visibilidad de títulos e iconos en modo oscuro */
+body.dark-mode .page-title,
+body.dark-mode .news-card-title,
+body.dark-mode .article-detail-title,
+body.dark-mode .contact-form-section h2,
+body.dark-mode .contact-info-section h2 {
+  color: var(--accent-gold);
+}
+
+body.dark-mode .post-timestamp,
+body.dark-mode .news-card-meta,
+body.dark-mode .article-detail-meta {
+  color: #b0b3b8;
+}
+
+body.dark-mode .footer-action {
+  color: #b0b3b8;
+}
+
+body.dark-mode .footer-action:hover {
+  color: var(--text-light);
+}
+
+body.dark-mode .post-options-btn {
+  color: #b0b3b8;
+}
+
+body.dark-mode .post-options-btn:hover {
+  color: var(--text-light);
+}
+
+body.dark-mode .article-detail-body {
+  color: var(--text-dark);
+}
+
+body.dark-mode .contact-details i {
+  color: var(--accent-gold);
+}
+
+body.dark-mode .share-title {
+  color: var(--text-light);
+}
+
+/* Mejorar visibilidad de elementos en la pantalla principal */
+body.dark-mode .action-btn {
+  color: var(--accent-gold);
+}
+
+body.dark-mode .action-btn:hover {
+  background-color: #1b263b;
+  color: var(--text-light);
+}
+
+body.dark-mode .comment-submit-btn {
+  color: var(--accent-gold);
+}
+
+body.dark-mode .comment-submit-btn:hover {
+  color: var(--text-light);
+}
+
+body.dark-mode .author-name {
+  color: var(--text-light);
+}
+
+body.dark-mode .post-options-menu,
+body.dark-mode .comment-options-menu {
+  background-color: #243049;
+  color: var(--text-dark);
+}
+
+body.dark-mode .post-options-menu button,
+body.dark-mode .comment-options-menu button {
+  color: var(--text-dark);
+}
+
+body.dark-mode .post-options-menu button:hover,
+body.dark-mode .comment-options-menu button:hover {
+  background-color: #1b263b;
+}
+
+body.dark-mode .reaction-btn {
+  border-color: #415a77;
+  color: var(--text-dark);
+}
+
+body.dark-mode .reaction-btn:hover {
+  background-color: #1b263b;
+}
+
+body.dark-mode .filter-btn {
+  border-color: #415a77;
+  color: var(--text-dark);
+}
+
+body.dark-mode .drag-drop-area {
+  border-color: #415a77;
+}
+
+body.dark-mode .drag-drop-area.dragover {
+  background-color: rgba(212, 175, 55, 0.1);
+}
+
+body.dark-mode .skeleton {
+  background: linear-gradient(90deg, #2a3441 25%, #1e2936 50%, #2a3441 75%);
+  background-size: 200% 100%;
+}
+
+body.dark-mode .skeleton-post {
+  background-color: #243049;
+}

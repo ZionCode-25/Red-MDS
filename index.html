@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Comunidad Monte Sión</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="main-header">
+      <div class="header-container">
+        <a href="index.html" class="logo">Monte Sión</a>
+        <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+          <ul class="nav-list" role="menubar">
+            <li role="none">
+              <a
+                href="index.html"
+                class="active"
+                data-tooltip="Inicio"
+                role="menuitem"
+                aria-current="page"
+                ><i class="fas fa-home" aria-hidden="true"></i
+                ><span class="nav-link-text">Inicio</span></a
+              >
+            </li>
+            <li role="none">
+              <a href="noticias.html" data-tooltip="Noticias" role="menuitem"
+                ><i class="fas fa-newspaper" aria-hidden="true"></i
+                ><span class="nav-link-text">Noticias</span></a
+              >
+            </li>
+            <li role="none">
+              <a href="info.html" data-tooltip="Información" role="menuitem"
+                ><i class="fas fa-info-circle" aria-hidden="true"></i
+                ><span class="nav-link-text">Información</span></a
+              >
+            </li>
+            <li role="none">
+              <a href="contacto.html" data-tooltip="Contacto" role="menuitem"
+                ><i class="fas fa-envelope" aria-hidden="true"></i
+                ><span class="nav-link-text">Contacto</span></a
+              >
+            </li>
+          </ul>
+
+          <!-- Sección de usuario para móvil (cuando está logueado) -->
+          <div
+            id="mobile-user-section"
+            class="mobile-user-section"
+            style="display: none"
+          >
+            <div class="mobile-user-info">
+              <img
+                id="mobile-user-avatar"
+                src="https://i.pravatar.cc/40?u=default"
+                alt="Avatar de usuario"
+                class="user-avatar-small"
+              />
+              <span id="mobile-user-name">Usuario</span>
+            </div>
+            <div class="mobile-user-actions">
+              <a href="#"><i class="fas fa-user-circle"></i> Mi Perfil</a>
+              <a href="#"><i class="fas fa-cog"></i> Configuraciones</a>
+              <div class="mobile-dark-mode-toggle">
+                <label for="mobile-dark-mode-checkbox"
+                  ><i class="fas fa-moon" aria-hidden="true"></i> Modo
+                  Oscuro</label
+                >
+                <label class="switch" aria-label="Activar modo oscuro en móvil">
+                  <input
+                    type="checkbox"
+                    id="mobile-dark-mode-checkbox"
+                    aria-describedby="mobile-dark-mode-description"
+                  />
+                  <span class="slider round"></span>
+                  <span id="mobile-dark-mode-description" class="sr-only"
+                    >Cambia entre modo claro y oscuro en dispositivos
+                    móviles</span
+                  >
+                </label>
+              </div>
+              <a href="#" id="mobile-logout-link" class="logout-link"
+                ><i class="fas fa-sign-out-alt"></i> Cerrar Sesión</a
+              >
+            </div>
+          </div>
+        </nav>
+        <div class="header-actions">
+          <!-- Botones de autenticación (cuando NO está logueado) -->
+          <div id="auth-buttons" class="auth-buttons">
+            <a href="login.html" class="auth-btn secondary">Iniciar Sesión</a>
+            <a href="login.html" class="auth-btn">Registrarse</a>
+          </div>
+
+          <!-- Menú de Usuario (cuando está logueado) -->
+          <div
+            id="user-menu-container"
+            class="user-menu-container"
+            style="display: none"
+          >
+            <button
+              type="button"
+              class="user-menu-toggle"
+              aria-label="Abrir menú de usuario"
+              aria-expanded="false"
+              aria-haspopup="true"
+            >
+              <img
+                id="user-avatar"
+                src="https://i.pravatar.cc/40?u=default"
+                alt="Avatar de usuario"
+                class="user-avatar-small"
+              />
+              <span id="user-name" class="user-name-header">Usuario</span>
+            </button>
+            <div
+              class="user-dropdown-menu"
+              role="menu"
+              aria-label="Menú de usuario"
+            >
+              <a href="#" role="menuitem"
+                ><i class="fas fa-user-circle"></i> Mi Perfil</a
+              >
+              <a href="#" role="menuitem"
+                ><i class="fas fa-cog"></i> Configuraciones</a
+              >
+              <div class="dark-mode-toggle" role="menuitem">
+                <label for="dark-mode-checkbox"
+                  ><i class="fas fa-moon"></i> Modo Oscuro</label
+                >
+                <label class="switch" aria-label="Activar modo oscuro">
+                  <input
+                    type="checkbox"
+                    id="dark-mode-checkbox"
+                    aria-describedby="dark-mode-description"
+                  />
+                  <span class="slider round"></span>
+                  <span id="dark-mode-description" class="sr-only"
+                    >Cambia entre modo claro y oscuro</span
+                  >
+                </label>
+              </div>
+              <div class="menu-divider" role="separator"></div>
+              <a href="#" id="logout-link" class="logout-link" role="menuitem"
+                ><i class="fas fa-sign-out-alt"></i> Cerrar Sesión</a
+              >
+            </div>
+          </div>
+          <button
+            type="button"
+            class="hamburger"
+            aria-label="Abrir menú de navegación"
+            aria-expanded="false"
+            aria-controls="main-nav"
+          >
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Overlay para el menú móvil -->
+    <div class="nav-overlay"></div>
+
+    <main class="main-content">
+      <div class="content-container">
+        <!-- Caja para crear una nueva publicación -->
+        <section class="post-creator-card">
+          <div class="post-creator-header">
+            <img
+              src="https://i.pravatar.cc/50?u=pastor"
+              alt="Avatar del usuario"
+              class="user-avatar"
+            />
+            <textarea
+              id="post-textarea"
+              placeholder="¿Qué estás pensando, Pastor Juan?"
+              aria-label="Escribir nueva publicación"
+              rows="3"
+            ></textarea>
+          </div>
+          <!-- Contenedor para la previsualización de la imagen -->
+          <div
+            id="image-preview-container"
+            class="image-preview-container"
+          ></div>
+
+          <div class="post-creator-actions">
+            <!-- Hacemos que el botón active la subida de archivos -->
+            <label for="file-upload" class="action-btn"
+              ><i class="fas fa-image"></i> Foto/Video</label
+            >
+            <input
+              type="file"
+              id="file-upload"
+              accept="image/*"
+              class="visually-hidden"
+            />
+            <button type="button" class="action-btn" aria-label="Crear evento">
+              <i class="fas fa-calendar-alt" aria-hidden="true"></i> Evento
+            </button>
+            <button
+              type="button"
+              id="publish-post-btn"
+              class="publish-btn"
+              aria-label="Publicar nueva entrada"
+            >
+              Publicar
+            </button>
+          </div>
+        </section>
+
+        <!-- Feed de publicaciones -->
+        <!-- El contenido del feed se generará dinámicamente con JavaScript -->
+        <div
+          id="feed-container"
+          class="feed"
+          role="feed"
+          aria-label="Publicaciones de la comunidad"
+          aria-live="polite"
+        ></div>
+      </div>
+    </main>
+
+    <!-- Firebase Scripts -->
+    <script type="module" src="firebase-config.js"></script>
+    <script src="script.js"></script>
+    <script type="module" src="navigation.js"></script>
+    <script type="module" src="feed.js"></script>
+    <script type="module" src="auth-integration.js"></script>
+  </body>
+</html>

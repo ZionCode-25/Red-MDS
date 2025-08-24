@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Comunidad Monte Sión</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-container">
+            <a href="index.html" class="logo">Monte Sión</a>
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" data-tooltip="Inicio"><i class="fas fa-home"></i><span class="nav-link-text">Inicio</span></a></li>
+                    <li><a href="noticias.html" data-tooltip="Noticias"><i class="fas fa-newspaper"></i><span class="nav-link-text">Noticias</span></a></li>
+                    <li><a href="info.html" data-tooltip="Información"><i class="fas fa-info-circle"></i><span class="nav-link-text">Información</span></a></li>
+                    <li><a href="contacto.html" class="active" data-tooltip="Contacto"><i class="fas fa-envelope"></i><span class="nav-link-text">Contacto</span></a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <div class="user-menu-container">
+                    <button class="user-menu-toggle">
+                        <img src="https://i.pravatar.cc/40?u=pastor" alt="Avatar de usuario" class="user-avatar-small">
+                    </button>
+                    <div class="user-dropdown-menu">
+                        <a href="#"><i class="fas fa-user-circle"></i> Mi Perfil</a>
+                        <a href="#"><i class="fas fa-cog"></i> Configuraciones</a>
+                        <div class="dark-mode-toggle">
+                            <label for="dark-mode-checkbox"><i class="fas fa-moon"></i> Modo Oscuro</label>
+                            <label class="switch">
+                                <input type="checkbox" id="dark-mode-checkbox">
+                                <span class="slider round"></span>
+                            </label>
+                        </div>
+                        <div class="menu-divider"></div>
+                        <a href="#" class="logout-link"><i class="fas fa-sign-out-alt"></i> Cerrar Sesión</a>
+                    </div>
+                </div>
+                <button class="hamburger"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="content-container">
+            <h1 class="page-title">Ponte en Contacto</h1>
+            <div class="contact-grid">
+                <section class="contact-form-section">
+                    <h2>Envíanos un Mensaje</h2>
+                    <form id="contact-form" class="contact-form">
+                        <input type="text" name="name" placeholder="Tu Nombre" required>
+                        <input type="email" name="email" placeholder="Tu Correo Electrónico" required>
+                        <input type="text" name="subject" placeholder="Asunto" required>
+                        <textarea name="message" placeholder="Tu Mensaje..." rows="6" required></textarea>
+                        <button type="submit" class="publish-btn">Enviar Mensaje</button>
+                    </form>
+                </section>
+                <section class="contact-info-section">
+                    <h2>Nuestra Ubicación</h2>
+                    <div id="map" class="map-container"></div>
+                    <div class="contact-details">
+                        <p><i class="fas fa-map-marker-alt"></i> Av. Siempre Viva 742, San Juan, Argentina</p>
+                        <p><i class="fas fa-phone"></i> +54 9 264 123 4567</p>
+                        <p><i class="fas fa-envelope"></i> contacto@montesion.org</p>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+    <!-- ¡IMPORTANTE! Reemplaza TU_API_KEY con tu clave de Google Maps -->
+    <script src="https://maps.googleapis.com/maps/api/js?key=TU_API_KEY&callback=initMap" async defer></script>
+    <script src="contacto.js"></script>
+
+</body>
+</html>

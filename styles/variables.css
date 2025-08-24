@@ -1,0 +1,12 @@
+/* --- Variables de Color y Fuentes --- */
+:root {
+  --primary-blue: #0a2342;
+  --accent-gold: #d4af37;
+  --light-gold: #f0e0b2;
+  --background-light: #f0f2f5;
+  --text-dark: #333;
+  --text-light: #ffffff;
+  --border-color: #dddddd;
+  --font-headings: "Playfair Display", serif;
+  --font-body: "Montserrat", sans-serif;
+}
